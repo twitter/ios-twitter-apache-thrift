@@ -7,13 +7,13 @@ jobs:
   test-macOS:
     runs-on: macOS-latest
     steps:
-      - uses: actions/checkout@main
+      - uses: actions/checkout@v6
       - name: SwiftPM Build
         run: swift test
   test-iOS:
     runs-on: macOS-latest
     steps:
-      - uses: actions/checkout@main
+      - uses: actions/checkout@v6
       - name: xcodebuild
         run: |-
           xcodebuild \
@@ -26,6 +26,6 @@ jobs:
     container:
       image: swift:5.5.0
     steps:
-      - uses: actions/checkout@main
+      - uses: actions/checkout@v6
       - name: SwiftPM Build
         run: swift test
